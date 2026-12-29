@@ -23,26 +23,6 @@ menuBouton.addEventListener('click', () => ouvrirMenu(!menu.classList.contains('
 menu.addEventListener('click', e => { if (e.target.closest('a')) ouvrirMenu(false); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') ouvrirMenu(false); });
 
-// Écrans de l'ERP
-const onglets = [...document.querySelectorAll('[role=tab]')], ecran = $('#ecran'), image = $('#ecran img');
-const sources = window.IMAGES || {};
-function montrer(o) {
-  onglets.forEach(x => { x.setAttribute('aria-selected', x === o); x.tabIndex = x === o ? 0 : -1; });
-  image.src = sources[o.dataset.img] || `images/${o.dataset.img}.webp`;
-  image.alt = o.dataset.alt;
-  ecran.setAttribute('aria-labelledby', o.id);
-}
-onglets.forEach((o, i) => {
-  o.addEventListener('click', () => montrer(o));
-  o.addEventListener('keydown', e => {
-    const pas = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-    if (!pas) return;
-    e.preventDefault();
-    const s = onglets[(i + pas + onglets.length) % onglets.length];
-    montrer(s); s.focus();
-  });
-});
-
 // Estimation
 const calcul = $('#calcul');
 const borne = (champ, min, max) => Math.min(max, Math.max(min, Math.round(Number(champ.value)) || min));

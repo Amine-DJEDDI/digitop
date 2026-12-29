@@ -7,129 +7,77 @@
 <meta name="description" content="ERP installé chez vous : achats, stocks, production, qualité, ventes et finance. Licence à vie, mise en service et formation comprises.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%232447c8'/%3E%3Cpath d='M9 7h7a9 9 0 010 18H9z' fill='%23fff'/%3E%3Cpath d='M14 12h2a4 4 0 010 8h-2z' fill='%23ffb81c'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
-
-<header class="haut">
-  <div class="cadre haut-ligne">
-    <a class="marque" href="#accueil" aria-label="DIGITOP, accueil">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="5" fill="#2447c8"/><path d="M9 7h7a9 9 0 010 18H9z" fill="#fff"/><path d="M14 12h2a4 4 0 010 8h-2z" fill="#ffb81c"/></svg>
-      DIGITOP
-    </a>
-    <button class="menu-bouton" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav id="menu" class="menu" aria-label="Navigation principale">
-      <a href="#solution">La solution</a>
-      <a href="#packs">Packs et prix</a>
-      <a href="#services">Services</a>
-      <a href="#apropos">Qui sommes-nous</a>
-      <a class="bouton petit" href="#contact">Demander une démo</a>
-    </nav>
-  </div>
-</header>
-
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-infinity" viewBox="0 0 24 24"><path d="M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8" /></symbol><symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M12 20h.01" />  <path d="M8.5 16.429a5 5 0 0 1 7 0" />  <path d="M5 12.859a10 10 0 0 1 5.17-2.69" />  <path d="M19 12.859a10 10 0 0 0-2.007-1.523" />  <path d="M2 8.82a15 15 0 0 1 4.177-2.643" />  <path d="M22 8.82a15 15 0 0 0-11.288-3.764" />  <path d="m2 2 20 20" /></symbol><symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />  <path d="M22 10v6" />  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol><symbol id="i-package" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />  <path d="M12 22V12" />  <polyline points="3.29 7 12 12 20.71 7" />  <path d="m7.5 4.27 9 5.15" /></symbol><symbol id="i-factory" viewBox="0 0 24 24"><path d="M12 16h.01" />  <path d="M16 16h.01" />  <path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z" />  <path d="M8 16h.01" /></symbol><symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />  <path d="M15 18H9" />  <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />  <circle cx="17" cy="18" r="2" />  <circle cx="7" cy="18" r="2" /></symbol><symbol id="i-shopping-cart" viewBox="0 0 24 24"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />  <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />  <circle cx="18" cy="20" r="2" />  <circle cx="8" cy="20" r="2" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />  <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-scan-barcode" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2" />  <path d="M17 3h2a2 2 0 0 1 2 2v2" />  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />  <path d="M8 7v10" />  <path d="M12 7v10" />  <path d="M17 7v10" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="i-calendar-days" viewBox="0 0 24 24"><path d="M8 2v3" />  <path d="M16 2v3" />  <rect x="3" y="3" width="18" height="18" rx="2" />  <path d="M3 9h18" />  <path d="M8 13h.01" />  <path d="M12 13h.01" />  <path d="M16 13h.01" />  <path d="M8 17h.01" />  <path d="M12 17h.01" />  <path d="M16 17h.01" /></symbol><symbol id="i-chart-line" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" />  <path d="m19 9-5 5-4-4-3 3" /></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />  <path d="M16 3.128a4 4 0 0 1 0 7.744" />  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />  <circle cx="9" cy="7" r="4" /></symbol><symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3" />  <path d="M3 5v14a9 3 0 0 0 18 0V5" />  <path d="M3 12a9 3 0 0 0 18 0" /></symbol><symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />  <circle cx="11" cy="11" r="8" /></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0" />  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /></symbol><symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol><symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2" />  <line x1="8" x2="16" y1="21" y2="21" />  <line x1="12" x2="12" y1="17" y2="21" /></symbol><symbol id="i-route" viewBox="0 0 24 24"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />  <circle cx="18" cy="19" r="3" />  <circle cx="6" cy="5" r="3" /></symbol></svg>
+<header class="haut"><div class="cadre haut-ligne">
+  <a class="marque" href="#accueil" aria-label="DIGITOP, accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="5" fill="#2447c8"/><path d="M9 7h7a9 9 0 010 18H9z" fill="#fff"/><path d="M14 12h2a4 4 0 010 8h-2z" fill="#ffb81c"/></svg>DIGITOP</a>
+  <button class="menu-bouton" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" class="menu" aria-label="Navigation principale">
+    <a href="#solution">La solution</a><a href="#packs">Packs et prix</a><a href="#services">Services</a><a href="#apropos">Qui sommes-nous</a>
+    <a class="bouton petit" href="#contact">Demander une démo</a>
+  </nav></div></header>
 <main id="contenu">
 
-<section class="ouverture" id="accueil">
-  <div class="cadre">
-    <h1>Votre activité suivie du premier achat à la dernière livraison</h1>
-    <p class="chapo">DIGITOP installe chez vous un ERP qui réunit achats, stocks, production, ventes et finance. Vos équipes saisissent une fois, vous voyez tout.</p>
-    <div class="actions">
-      <a class="bouton" href="#contact">Demander une démo</a>
-      <a class="lien" href="#packs">Voir les packs et les prix</a>
-    </div>
+<section class="ouverture" id="accueil"><div class="cadre ouverture-grille">
+  <div class="ouverture-texte">
+    <h1>Votre dépôt, votre atelier et vos livraisons sur un seul écran</h1>
+    <p class="chapo">DIGITOP installe chez vous un ERP simple, et forme vos équipes jusqu'à ce qu'elles soient à l'aise.</p>
+    <div class="actions"><a class="bouton" href="#contact">Demander une démo</a><a class="bouton contour" href="#packs">Voir les packs</a></div>
+    <ul class="gages"><li><svg class="ic " aria-hidden="true"><use href="#i-infinity"/></svg>Licence à vie</li><li><svg class="ic " aria-hidden="true"><use href="#i-wifi-off"/></svg>Fonctionne sans Internet</li><li><svg class="ic " aria-hidden="true"><use href="#i-graduation-cap"/></svg>Formation comprise</li></ul>
   </div>
-
-  <div class="cadre parcours-zone">
-    <p class="parcours-titre">Exemple : le parcours d'un lot dans l'ERP</p>
-    <ol class="parcours">
-      <li><b>Commande</b><span>BC-2026-00042</span><small>Envoyée au fournisseur</small></li>
-      <li><b>Réception</b><span>1 200 kg</span><small>Quantité et date limite contrôlées</small></li>
-      <li class="etiquette"><b>Lot</b><span>BAS-261229-001</span><small>Étiqueté, localisé, valorisé</small></li>
-      <li><b>Fabrication</b><span>FO-2026-00118</span><small>2 000 unités produites</small></li>
-      <li><b>Livraison</b><span>Client A</span><small>Chauffeur et véhicule affectés</small></li>
-    </ol>
+  <div class="scene">
+    <img src="images/depot.svg" width="670" height="545" alt="Illustration : un dépôt avec rayonnages, une ligne de production et un camion de livraison">
+    <div class="bulle b-stock"><b><svg class="ic " aria-hidden="true"><use href="#i-package"/></svg>Stock bas</b><span>Parfum citron</span><div class="jauge"><i style="width:40%"></i></div><small>120 kg sur 300 kg</small></div>
+    <div class="bulle b-prod"><b><svg class="ic " aria-hidden="true"><use href="#i-factory"/></svg>En fabrication</b><span>FO-2026-00118</span><small>2 000 unités, atelier 1</small></div>
+    <div class="bulle b-liv"><b><svg class="ic " aria-hidden="true"><use href="#i-truck"/></svg>Livraison prête</b><span>Client A</span><small>Départ 14:00</small></div>
   </div>
-</section>
+</div></section>
 
-<section class="solution" id="solution">
-  <div class="cadre">
-    <h2>Ce que vos équipes en font chaque jour</h2>
-    <div class="ecrans">
-      <div class="onglets" role="tablist" aria-label="Écrans de l'ERP">
-        <button role="tab" id="o1" aria-controls="ecran" aria-selected="true" data-img="erp-tableau-de-bord" data-alt="Tableau de bord : lots actifs, mouvements du jour, produits en stock bas">
-          <b>Achats et stocks</b><span>Demandes, bons de commande, réceptions. Les stocks bas et les dates limites remontent dès l'ouverture.</span></button>
-        <button role="tab" id="o2" aria-controls="ecran" aria-selected="false" tabindex="-1" data-img="erp-planification" data-alt="Planning de production à la semaine">
-          <b>Production</b><span>Le planning de l'atelier à la semaine, les matières réservées et les conflits signalés.</span></button>
-        <button role="tab" id="o3" aria-controls="ecran" aria-selected="false" tabindex="-1" data-img="erp-finance" data-alt="Tableau de bord finance : ventes, marge, achats et pertes">
-          <b>Finance</b><span>Ventes, achats, marge sur matière, pertes et valeur du stock, sur la période de votre choix.</span></button>
-      </div>
-      <figure class="ecran" id="ecran" role="tabpanel" aria-labelledby="o1">
-        <img src="images/erp-tableau-de-bord.webp" width="1330" height="655" alt="Tableau de bord : lots actifs, mouvements du jour, produits en stock bas">
-        <figcaption>Écran réel de l'ERP, avec des données d'exemple.</figcaption>
-      </figure>
-    </div>
-    <dl class="aussi">
-      <div><dt>Traçabilité</dt><dd>Retrouvez en quelques secondes d'où vient un lot et chez quels clients il est parti.</dd></div>
-      <div><dt>Qualité</dt><dd>Non-conformités, évaluation des fournisseurs et indicateurs pour préparer vos audits.</dd></div>
-      <div><dt>Ventes</dt><dd>Clients, tarifs négociés, commandes, livraisons et flotte de véhicules.</dd></div>
-      <div><dt>Droits d'accès</dt><dd>Chacun voit ce qui concerne son poste, et chaque action est enregistrée.</dd></div>
-    </dl>
+<section class="fil"><div class="cadre">
+  <h2>Suivez un lot du fournisseur au client</h2>
+  <p>Un client signale un problème ? Vous retrouvez l'origine du produit et tous les clients livrés.</p>
+  <ol class="parcours">
+    <li><span class="rond"><svg class="ic " aria-hidden="true"><use href="#i-shopping-cart"/></svg></span><b>Commande</b><small>BC-2026-00042</small></li>
+    <li><span class="rond"><svg class="ic " aria-hidden="true"><use href="#i-shield-check"/></svg></span><b>Réception</b><small>1 200 kg contrôlés</small></li>
+    <li class="actif"><span class="rond"><svg class="ic " aria-hidden="true"><use href="#i-scan-barcode"/></svg></span><b>Lot</b><small>BAS-261229-001</small></li>
+    <li><span class="rond"><svg class="ic " aria-hidden="true"><use href="#i-factory"/></svg></span><b>Fabrication</b><small>2 000 unités</small></li>
+    <li><span class="rond"><svg class="ic " aria-hidden="true"><use href="#i-truck"/></svg></span><b>Livraison</b><small>Client A</small></li>
+  </ol>
+</div></section>
+
+<section class="solution" id="solution"><div class="cadre">
+  <div class="tete"><h2>Les vrais écrans, pas des promesses</h2><p>Voici l'ERP tel que vos équipes l'utiliseront. Les données affichées sont des exemples.</p></div>
+  <article class="zoom "><div class="zoom-texte"><span class="pastille"><svg class="ic " aria-hidden="true"><use href="#i-package"/></svg></span><h3>Ne tombez plus en rupture</h3><p>L'ERP signale les produits sous le minimum et les lots bientôt périmés. La demande d'achat part en un clic.</p><ul class="coches"><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Alertes de stock bas et de péremption</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Demandes, bons de commande, réceptions</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Chaque mouvement est tracé</li></ul></div>
+<figure class="fenetre"><div class="barre" aria-hidden="true"><i></i><i></i><i></i></div><img src="images/zoom-stock.webp" width="700" height="440" loading="lazy" alt="Produits en stock bas et derniers mouvements de lots"></figure></article>
+  <article class="zoom inverse"><div class="zoom-texte"><span class="pastille"><svg class="ic " aria-hidden="true"><use href="#i-calendar-days"/></svg></span><h3>Planifiez l'atelier sans conflit</h3><p>Placez vos ordres de fabrication sur la semaine. Les matières nécessaires et les conflits d'atelier apparaissent tout de suite.</p><ul class="coches"><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Planning au jour, à la semaine, au mois</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Recettes et quantités calculées</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Suivi des lots produits</li></ul></div>
+<figure class="fenetre"><div class="barre" aria-hidden="true"><i></i><i></i><i></i></div><img src="images/zoom-planning.webp" width="900" height="538" loading="lazy" alt="Planning de production de la semaine"></figure></article>
+  <article class="zoom "><div class="zoom-texte"><span class="pastille"><svg class="ic " aria-hidden="true"><use href="#i-chart-line"/></svg></span><h3>Sachez ce que vous gagnez vraiment</h3><p>Ventes, coût des matières, marge et pertes, sans ressaisie. Filtrez par produit, client ou fournisseur.</p><ul class="coches"><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Marge par produit et par client</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Valeur du stock au jour le jour</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Export vers Excel</li></ul></div>
+<figure class="fenetre"><div class="barre" aria-hidden="true"><i></i><i></i><i></i></div><img src="images/zoom-finance.webp" width="860" height="540" loading="lazy" alt="Ventes, marge, achats et pertes"></figure></article>
+  <ul class="modules">
+    <li><svg class="ic " aria-hidden="true"><use href="#i-shield-check"/></svg><div><h3>Qualité</h3><p>Non-conformités, actions et évaluation des fournisseurs.</p></div></li>
+    <li><svg class="ic " aria-hidden="true"><use href="#i-users"/></svg><div><h3>Droits d'accès</h3><p>Chacun voit ce qui concerne son poste.</p></div></li>
+    <li><svg class="ic " aria-hidden="true"><use href="#i-truck"/></svg><div><h3>Livraisons</h3><p>Commandes, tournées, véhicules et chauffeurs.</p></div></li>
+    <li><svg class="ic " aria-hidden="true"><use href="#i-database"/></svg><div><h3>Sauvegardes</h3><p>Automatiques, pour repartir vite après une panne.</p></div></li>
+    <li><svg class="ic " aria-hidden="true"><use href="#i-search"/></svg><div><h3>Audit</h3><p>L'historique complet, prêt pour vos contrôles.</p></div></li>
+    <li><svg class="ic " aria-hidden="true"><use href="#i-bell"/></svg><div><h3>Notifications</h3><p>Les bonnes personnes sont prévenues aussitôt.</p></div></li>
+  </ul>
+</div></section>
+
+<section class="packs" id="packs"><div class="cadre">
+  <div class="tete centre"><h2>Choisissez votre pack</h2><p>Un paiement unique. Chaque pack comprend la licence à vie, un serveur, 5 postes, la mise en service et la formation.</p></div>
+  <div class="grille-packs">
+    <article class="pack"><h3>Basic</h3><p class="pour">Maîtriser achats et stocks</p><p class="prix"><strong>450 000</strong> DA HT</p><a class="bouton contour" href="#contact" data-choisir="Basic">Choisir Basic</a>
+      <ul class="coches"><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Demandes d'achat et bons de commande</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Réceptions et mouvements</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Lots et traçabilité</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Alertes et tableau de bord</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>2 sessions de formation</li></ul></article>
+    <article class="pack conseille"><p class="ruban">Conseillé aux ateliers</p><h3>Avancé</h3><p class="pour">Piloter aussi la fabrication</p><p class="prix"><strong>750 000</strong> DA HT</p><a class="bouton" href="#contact" data-choisir="Avancé">Choisir Avancé</a>
+      <ul class="coches"><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><b>Tout le pack Basic</b></li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Ordres de fabrication et planning</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Recettes et produits finis</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Qualité et non-conformités</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Indicateurs et objectifs</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>2 sessions de formation</li></ul></article>
+    <article class="pack"><h3>Complet</h3><p class="pour">Gérer toute l'entreprise</p><p class="prix"><strong>1 200 000</strong> DA HT</p><a class="bouton contour" href="#contact" data-choisir="Complet">Choisir Complet</a>
+      <ul class="coches"><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><b>Tout le pack Avancé</b></li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Clients, commandes, livraisons</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Tableau de bord finance</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Application Android</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Reprise de vos données</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>4 sessions de formation</li></ul></article>
   </div>
-</section>
-
-<section class="packs" id="packs">
-  <div class="cadre">
-    <h2>Trois packs, installation et formation comprises</h2>
-    <p class="intro">Vous payez la licence une fois et vous la gardez. Chaque pack comprend un serveur, 5 postes et la mise en service.</p>
-    <div class="grille-packs">
-      <article class="pack">
-        <h3>Basic</h3>
-        <p class="pour">Pour maîtriser achats et stocks</p>
-        <p class="prix"><strong>450 000</strong> DA HT</p>
-        <ul>
-          <li>Demandes d'achat et bons de commande</li>
-          <li>Réceptions, stocks et mouvements</li>
-          <li>Lots, dates limites et traçabilité</li>
-          <li>Alertes et tableau de bord</li>
-          <li>2 sessions de formation</li>
-        </ul>
-        <a class="bouton contour" href="#contact" data-choisir="Basic">Choisir Basic</a>
-      </article>
-      <article class="pack conseille">
-        <p class="ruban">Conseillé aux ateliers</p>
-        <h3>Avancé</h3>
-        <p class="pour">Pour piloter aussi la fabrication</p>
-        <p class="prix"><strong>750 000</strong> DA HT</p>
-        <ul>
-          <li><b>Tout le pack Basic</b></li>
-          <li>Ordres de fabrication et planning</li>
-          <li>Recettes et produits finis</li>
-          <li>Qualité et non-conformités</li>
-          <li>Indicateurs et objectifs</li>
-          <li>2 sessions de formation</li>
-        </ul>
-        <a class="bouton" href="#contact" data-choisir="Avancé">Choisir Avancé</a>
-      </article>
-      <article class="pack">
-        <h3>Complet</h3>
-        <p class="pour">Pour gérer toute l'entreprise</p>
-        <p class="prix"><strong>1 200 000</strong> DA HT</p>
-        <ul>
-          <li><b>Tout le pack Avancé</b></li>
-          <li>Clients, commandes et livraisons</li>
-          <li>Tableau de bord finance</li>
-          <li>Application Android</li>
-          <li>Reprise de vos données</li>
-          <li>4 sessions de formation</li>
-        </ul>
-        <a class="bouton contour" href="#contact" data-choisir="Complet">Choisir Complet</a>
-      </article>
-    </div>
-    <p class="mention">Prix donnés à titre d'exemple, hors taxes. Le prix définitif figure sur votre devis.</p>
-
-    <form class="calcul" id="calcul">
+  <p class="mention">Prix donnés à titre d'exemple, hors taxes. Le prix définitif figure sur votre devis.</p>
+  <form class="calcul" id="calcul">
       <div class="calcul-choix">
         <h3>Estimez votre budget</h3>
         <fieldset class="segments"><legend>Pack</legend>
@@ -151,52 +99,43 @@
         <button class="bouton" type="button" id="envoyer-estimation">Demander ce devis</button>
       </div>
     </form>
-  </div>
-</section>
+</div></section>
 
-<section class="services" id="services">
-  <div class="cadre">
-    <h2>Nous restons avec vous jusqu'à ce que ça tourne</h2>
-    <ol class="etapes">
-      <li><h3>Audit</h3><p>Nous regardons comment vous travaillez : achats, dépôt, atelier, livraisons. Vous recevez un pack recommandé et un devis.</p></li>
-      <li><h3>Mise en service</h3><p>Nous installons le serveur et les postes chez vous, puis nous réglons vos dépôts, vos produits et vos droits d'accès.</p></li>
-      <li><h3>Reprise des données</h3><p>Vos produits, fournisseurs, clients et stocks sont repris depuis Excel ou votre ancien logiciel, puis vérifiés avec vous.</p></li>
-      <li><h3>Formation</h3><p>Une session pour les responsables, une pour les équipes, sur vos propres données.</p></li>
-      <li><h3>Suivi</h3><p>Une question, un nouveau besoin, un nouveau site : nous intervenons à la demande, sur devis.</p></li>
-    </ol>
-    <div class="android">
-      <div><h3>L'ERP dans la poche, avec Android</h3>
-      <p>Au dépôt ou à l'atelier, vos équipes scannent un lot, déclarent un mouvement et reçoivent les alertes sur leur téléphone. L'application se connecte à votre serveur, par votre réseau.</p></div>
-      <p class="android-prix">Comprise dans le pack Complet, en option dans les autres.</p>
-    </div>
-  </div>
-</section>
+<section class="mobile"><div class="cadre mobile-grille">
+  <div class="telephone" aria-hidden="true"><div class="tel-ecran">
+    <div class="tel-haut"><b>Lots</b><svg class="ic " aria-hidden="true"><use href="#i-bell"/></svg></div>
+    <div class="viseur"><svg class="ic " aria-hidden="true"><use href="#i-scan-barcode"/></svg></div>
+    <div class="tel-lot"><small>Lot scanné</small><b>BAS-261229-001</b><span>Base lavante, 1 200 kg</span><em>Disponible</em></div>
+    <div class="tel-bouton">Transférer vers l'atelier</div>
+  </div></div>
+  <div><h2>Le dépôt n'a pas besoin de PC</h2>
+    <p>Avec l'application Android, vos équipes travaillent là où se trouve la marchandise.</p>
+    <ul class="coches"><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Scanner un lot et voir son état</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Déclarer un transfert sur place</li><li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg>Recevoir les alertes sur le téléphone</li></ul>
+    <p class="note">Comprise dans le pack Complet, en option dans les autres. Écran illustratif.</p></div>
+</div></section>
 
-<section class="apropos" id="apropos">
-  <div class="cadre deux">
-    <div>
-      <h2>Qui sommes-nous</h2>
-      <p>DIGITOP est une société d'audit et de digitalisation. Nous partons du terrain : qui saisit quoi, où l'information se perd, ce qui manque au moment d'un audit.</p>
-      <p>Nous développons nous-mêmes notre ERP. La personne qui vous écoute parle directement à celle qui le construit.</p>
-    </div>
-    <div>
-      <h2>Pourquoi nous choisir</h2>
-      <ul class="raisons">
-        <li><b>Vos données restent chez vous.</b> Le serveur est dans vos locaux et l'ERP fonctionne sans Internet.</li>
-        <li><b>Pas d'abonnement.</b> La licence est à vie, vous ne payez que ce que vous ajoutez.</li>
-        <li><b>Des sauvegardes automatiques.</b> En cas de panne, vous repartez d'une copie récente.</li>
-        <li><b>Un seul interlocuteur,</b> de l'audit à la formation.</li>
-      </ul>
-    </div>
-  </div>
+<section class="services" id="services"><div class="cadre">
+  <div class="tete"><h2>De votre premier appel à vos équipes autonomes</h2></div>
+  <ol class="etapes">
+    <li><span class="rond"><svg class="ic " aria-hidden="true"><use href="#i-search"/></svg></span><h3>Audit</h3><p>Nous observons votre façon de travailler, puis nous vous remettons un devis.</p></li>
+    <li><span class="rond"><svg class="ic " aria-hidden="true"><use href="#i-wrench"/></svg></span><h3>Mise en service</h3><p>Serveur, postes, dépôts, produits et droits : tout est réglé chez vous.</p></li>
+    <li><span class="rond"><svg class="ic " aria-hidden="true"><use href="#i-database"/></svg></span><h3>Migration</h3><p>Vos données sont reprises depuis Excel ou votre ancien logiciel.</p></li>
+    <li><span class="rond"><svg class="ic " aria-hidden="true"><use href="#i-graduation-cap"/></svg></span><h3>Formation</h3><p>Une session pour les responsables, une pour les équipes, sur vos données.</p></li>
+    <li><span class="rond"><svg class="ic " aria-hidden="true"><use href="#i-message-circle"/></svg></span><h3>Suivi</h3><p>Un besoin nouveau ? Nous intervenons à la demande, sur devis.</p></li>
+  </ol>
+</div></section>
+
+<section class="apropos" id="apropos"><div class="cadre deux">
+  <div><h2>Qui sommes-nous</h2>
+    <p>DIGITOP est une société d'audit et de digitalisation. Nous partons du terrain : qui saisit quoi, où l'information se perd, ce qui manque au moment d'un audit.</p>
+    <p>Nous développons nous-mêmes notre ERP. Votre demande arrive directement à ceux qui le construisent.</p></div>
+  <ul class="raisons">
+    <li><svg class="ic " aria-hidden="true"><use href="#i-monitor"/></svg><div><b>Vos données restent chez vous</b>Le serveur est dans vos locaux.</div></li>
+    <li><svg class="ic " aria-hidden="true"><use href="#i-infinity"/></svg><div><b>Pas d'abonnement</b>Vous ne payez que ce que vous ajoutez.</div></li>
+    <li><svg class="ic " aria-hidden="true"><use href="#i-route"/></svg><div><b>Un seul interlocuteur</b>De l'audit à la formation.</div></li>
+  </ul></div>
   <!-- ILS NOUS FONT CONFIANCE : à activer avec de vrais clients, et leur accord.
-       Mettre les logos dans images/clients/ puis retirer ces marques de commentaire.
-  <div class="cadre clients">
-    <h2>Ils nous font confiance</h2>
-    <ul>
-      <li><img src="images/clients/nom.svg" alt="Nom du client" height="44"></li>
-    </ul>
-  </div>
+  <div class="cadre clients"><h2>Ils nous font confiance</h2><ul><li><img src="images/clients/nom.svg" alt="Nom du client" height="44"></li></ul></div>
   -->
 </section>
 
@@ -210,15 +149,12 @@
   </div>
 </section>
 
-<section class="contact" id="contact">
-  <div class="cadre deux">
-    <div>
-      <h2>Voyons l'ERP ensemble</h2>
-      <p>Nous vous proposons une démonstration avec des exemples proches de votre métier.</p>
-      <ul class="coordonnees" id="coordonnees"></ul>
-      <p class="bientot" id="bientot" hidden>Contact bientôt disponible.</p>
-    </div>
-    <form class="formulaire" id="formulaire">
+<section class="contact" id="contact"><div class="cadre contact-boite"><div>
+  <h2>Voyez l'ERP avec vos propres exemples</h2>
+  <p>Nous préparons une démonstration proche de votre métier.</p>
+  <ul class="coordonnees" id="coordonnees"></ul>
+  <p class="bientot" id="bientot" hidden>Contact bientôt disponible.</p></div>
+  <form class="formulaire" id="formulaire">
       <label>Votre nom<input name="nom" required autocomplete="name"></label>
       <label>Entreprise<input name="entreprise" required autocomplete="organization"></label>
       <label>Téléphone<input name="telephone" type="tel" required autocomplete="tel"></label>
@@ -228,14 +164,10 @@
       <button class="bouton contour" type="button" id="whatsapp" hidden>Envoyer par WhatsApp</button></div>
       <p class="large aide" id="etat" role="status">Votre messagerie s'ouvre avec la demande déjà rédigée.</p>
     </form>
-  </div>
-</section>
+</div></section>
 </main>
-
-<footer class="bas"><div class="cadre bas-ligne">
-  <span>© 2026 DIGITOP, audit et digitalisation</span>
-  <nav aria-label="Pied de page"><a href="#packs">Packs et prix</a><a href="#questions">Questions fréquentes</a><a href="#contact">Contact</a></nav>
-</div></footer>
-<script src="script.js"></script>
+<footer class="bas"><div class="cadre bas-ligne"><span>© 2026 DIGITOP, audit et digitalisation</span>
+<nav aria-label="Pied de page"><a href="#packs">Packs et prix</a><a href="#questions">Questions fréquentes</a><a href="#contact">Contact</a></nav></div></footer>
+<script src="script.js?v=3"></script>
 </body>
 </html>
