@@ -1,237 +1,241 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DIGITOP — Digital Operations</title>
-    <meta name="description" content="DIGITOP — Solutions de gestion pour les entreprises. Stocks, achats, production et pilotage.">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DIGITOP, l'ERP des entreprises qui produisent</title>
+<meta name="description" content="ERP installé chez vous : achats, stocks, production, qualité, ventes et finance. Licence à vie, mise en service et formation comprises.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%232447c8'/%3E%3Cpath d='M9 7h7a9 9 0 010 18H9z' fill='%23fff'/%3E%3Cpath d='M14 12h2a4 4 0 010 8h-2z' fill='%23ffb81c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="saut" href="#contenu">Aller au contenu</a>
 
-<header class="site-header">
-    <div class="container nav">
-        <a class="brand" href="#accueil">
-            <span class="brand-mark">D</span>
-            <span>
-                <strong>DIGITOP</strong>
-                <small>Digital Operations</small>
-            </span>
-        </a>
-
-        <nav>
-            <a href="#solution">Solution</a>
-            <a href="#modules">Fonctionnalités</a>
-            <a href="#apropos">À propos</a>
-        </nav>
-
-        <a class="nav-cta" href="#contact">Demander une démo</a>
-    </div>
+<header class="haut">
+  <div class="cadre haut-ligne">
+    <a class="marque" href="#accueil" aria-label="DIGITOP, accueil">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="5" fill="#2447c8"/><path d="M9 7h7a9 9 0 010 18H9z" fill="#fff"/><path d="M14 12h2a4 4 0 010 8h-2z" fill="#ffb81c"/></svg>
+      DIGITOP
+    </a>
+    <button class="menu-bouton" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Navigation principale">
+      <a href="#solution">La solution</a>
+      <a href="#packs">Packs et prix</a>
+      <a href="#services">Services</a>
+      <a href="#apropos">Qui sommes-nous</a>
+      <a class="bouton petit" href="#contact">Demander une démo</a>
+    </nav>
+  </div>
 </header>
 
-<main>
-    <section id="accueil" class="hero">
-        <div class="container hero-grid">
-            <div class="hero-copy">
-                <div class="eyebrow">ERP • GESTION • INDUSTRIE</div>
-                <h1>Digitalisez vos opérations.<br><span>Maîtrisez votre activité.</span></h1>
-                <p>
-                    DIGITOP centralise les opérations essentielles de votre entreprise
-                    dans une solution simple, moderne et adaptée à votre organisation.
-                </p>
+<main id="contenu">
 
-                <div class="hero-actions">
-                    <a class="button primary" href="#contact">Demander une démonstration</a>
-                    <a class="button secondary" href="#solution">Découvrir la solution</a>
-                </div>
+<section class="ouverture" id="accueil">
+  <div class="cadre">
+    <h1>Votre activité suivie du premier achat à la dernière livraison</h1>
+    <p class="chapo">DIGITOP installe chez vous un ERP qui réunit achats, stocks, production, ventes et finance. Vos équipes saisissent une fois, vous voyez tout.</p>
+    <div class="actions">
+      <a class="bouton" href="#contact">Demander une démo</a>
+      <a class="lien" href="#packs">Voir les packs et les prix</a>
+    </div>
+  </div>
 
-                <div class="trust-row">
-                    <span>✓ Stocks</span>
-                    <span>✓ Achats</span>
-                    <span>✓ Production</span>
-                    <span>✓ Traçabilité</span>
-                </div>
-            </div>
+  <div class="cadre parcours-zone">
+    <p class="parcours-titre">Exemple : le parcours d'un lot dans l'ERP</p>
+    <ol class="parcours">
+      <li><b>Commande</b><span>BC-2026-00042</span><small>Envoyée au fournisseur</small></li>
+      <li><b>Réception</b><span>1 200 kg</span><small>Quantité et date limite contrôlées</small></li>
+      <li class="etiquette"><b>Lot</b><span>BAS-261229-001</span><small>Étiqueté, localisé, valorisé</small></li>
+      <li><b>Fabrication</b><span>FO-2026-00118</span><small>2 000 unités produites</small></li>
+      <li><b>Livraison</b><span>Client A</span><small>Chauffeur et véhicule affectés</small></li>
+    </ol>
+  </div>
+</section>
 
-            <div class="app-preview">
-                <div class="window-bar">
-                    <div class="dots"><i></i><i></i><i></i></div>
-                    <span>DIGITOP ERP</span>
-                    <span class="status">● Connecté</span>
-                </div>
+<section class="solution" id="solution">
+  <div class="cadre">
+    <h2>Ce que vos équipes en font chaque jour</h2>
+    <div class="ecrans">
+      <div class="onglets" role="tablist" aria-label="Écrans de l'ERP">
+        <button role="tab" id="o1" aria-controls="ecran" aria-selected="true" data-img="erp-tableau-de-bord" data-alt="Tableau de bord : lots actifs, mouvements du jour, produits en stock bas">
+          <b>Achats et stocks</b><span>Demandes, bons de commande, réceptions. Les stocks bas et les dates limites remontent dès l'ouverture.</span></button>
+        <button role="tab" id="o2" aria-controls="ecran" aria-selected="false" tabindex="-1" data-img="erp-planification" data-alt="Planning de production à la semaine">
+          <b>Production</b><span>Le planning de l'atelier à la semaine, les matières réservées et les conflits signalés.</span></button>
+        <button role="tab" id="o3" aria-controls="ecran" aria-selected="false" tabindex="-1" data-img="erp-finance" data-alt="Tableau de bord finance : ventes, marge, achats et pertes">
+          <b>Finance</b><span>Ventes, achats, marge sur matière, pertes et valeur du stock, sur la période de votre choix.</span></button>
+      </div>
+      <figure class="ecran" id="ecran" role="tabpanel" aria-labelledby="o1">
+        <img src="images/erp-tableau-de-bord.webp" width="1330" height="655" alt="Tableau de bord : lots actifs, mouvements du jour, produits en stock bas">
+        <figcaption>Écran réel de l'ERP, avec des données d'exemple.</figcaption>
+      </figure>
+    </div>
+    <dl class="aussi">
+      <div><dt>Traçabilité</dt><dd>Retrouvez en quelques secondes d'où vient un lot et chez quels clients il est parti.</dd></div>
+      <div><dt>Qualité</dt><dd>Non-conformités, évaluation des fournisseurs et indicateurs pour préparer vos audits.</dd></div>
+      <div><dt>Ventes</dt><dd>Clients, tarifs négociés, commandes, livraisons et flotte de véhicules.</dd></div>
+      <div><dt>Droits d'accès</dt><dd>Chacun voit ce qui concerne son poste, et chaque action est enregistrée.</dd></div>
+    </dl>
+  </div>
+</section>
 
-                <div class="preview-body">
-                    <aside class="mini-sidebar">
-                        <div class="mini-logo">D</div>
-                        <div class="mini-line active"></div>
-                        <div class="mini-line"></div>
-                        <div class="mini-line"></div>
-                        <div class="mini-line"></div>
-                        <div class="mini-line"></div>
-                    </aside>
+<section class="packs" id="packs">
+  <div class="cadre">
+    <h2>Trois packs, installation et formation comprises</h2>
+    <p class="intro">Vous payez la licence une fois et vous la gardez. Chaque pack comprend un serveur, 5 postes et la mise en service.</p>
+    <div class="grille-packs">
+      <article class="pack">
+        <h3>Basic</h3>
+        <p class="pour">Pour maîtriser achats et stocks</p>
+        <p class="prix"><strong>450 000</strong> DA HT</p>
+        <ul>
+          <li>Demandes d'achat et bons de commande</li>
+          <li>Réceptions, stocks et mouvements</li>
+          <li>Lots, dates limites et traçabilité</li>
+          <li>Alertes et tableau de bord</li>
+          <li>2 sessions de formation</li>
+        </ul>
+        <a class="bouton contour" href="#contact" data-choisir="Basic">Choisir Basic</a>
+      </article>
+      <article class="pack conseille">
+        <p class="ruban">Conseillé aux ateliers</p>
+        <h3>Avancé</h3>
+        <p class="pour">Pour piloter aussi la fabrication</p>
+        <p class="prix"><strong>750 000</strong> DA HT</p>
+        <ul>
+          <li><b>Tout le pack Basic</b></li>
+          <li>Ordres de fabrication et planning</li>
+          <li>Recettes et produits finis</li>
+          <li>Qualité et non-conformités</li>
+          <li>Indicateurs et objectifs</li>
+          <li>2 sessions de formation</li>
+        </ul>
+        <a class="bouton" href="#contact" data-choisir="Avancé">Choisir Avancé</a>
+      </article>
+      <article class="pack">
+        <h3>Complet</h3>
+        <p class="pour">Pour gérer toute l'entreprise</p>
+        <p class="prix"><strong>1 200 000</strong> DA HT</p>
+        <ul>
+          <li><b>Tout le pack Avancé</b></li>
+          <li>Clients, commandes et livraisons</li>
+          <li>Tableau de bord finance</li>
+          <li>Application Android</li>
+          <li>Reprise de vos données</li>
+          <li>4 sessions de formation</li>
+        </ul>
+        <a class="bouton contour" href="#contact" data-choisir="Complet">Choisir Complet</a>
+      </article>
+    </div>
+    <p class="mention">Prix donnés à titre d'exemple, hors taxes. Le prix définitif figure sur votre devis.</p>
 
-                    <div class="preview-content">
-                        <div class="preview-title">
-                            <div>
-                                <small>TABLEAU DE BORD</small>
-                                <h3>Vue d'ensemble</h3>
-                            </div>
-                            <div class="date-pill">Aujourd'hui</div>
-                        </div>
+    <form class="calcul" id="calcul">
+      <div class="calcul-choix">
+        <h3>Estimez votre budget</h3>
+        <fieldset class="segments"><legend>Pack</legend>
+          <label><input type="radio" name="pack" value="Basic"><span>Basic</span></label>
+          <label><input type="radio" name="pack" value="Avancé" checked><span>Avancé</span></label>
+          <label><input type="radio" name="pack" value="Complet"><span>Complet</span></label>
+        </fieldset>
+        <div class="ligne"><label for="postes">Nombre de postes<small>5 compris, puis 25 000 DA par poste</small></label>
+          <input id="postes" name="postes" type="number" min="5" max="200" value="5" inputmode="numeric"></div>
+        <div class="ligne"><label for="sessions">Formations en plus<small>30 000 DA la session</small></label>
+          <input id="sessions" name="sessions" type="number" min="0" max="50" value="0" inputmode="numeric"></div>
+        <label class="ligne case"><span>Application Android<small data-note="android">150 000 DA</small></span><input type="checkbox" name="android"></label>
+        <label class="ligne case"><span>Reprise de vos données<small data-note="migration">À partir de 80 000 DA</small></span><input type="checkbox" name="migration"></label>
+      </div>
+      <div class="calcul-total" aria-live="polite">
+        <p>Estimation</p>
+        <p class="total"><output id="total">750 000</output> <span>DA HT</span></p>
+        <ul id="detail"></ul>
+        <button class="bouton" type="button" id="envoyer-estimation">Demander ce devis</button>
+      </div>
+    </form>
+  </div>
+</section>
 
-                        <div class="kpi-grid">
-                            <div class="mini-card">
-                                <small>Stock</small>
-                                <strong>1 284</strong>
-                                <em>+8,4%</em>
-                            </div>
-                            <div class="mini-card">
-                                <small>Commandes</small>
-                                <strong>126</strong>
-                                <em>+4,2%</em>
-                            </div>
-                            <div class="mini-card">
-                                <small>Production</small>
-                                <strong>84</strong>
-                                <em>En cours</em>
-                            </div>
-                        </div>
+<section class="services" id="services">
+  <div class="cadre">
+    <h2>Nous restons avec vous jusqu'à ce que ça tourne</h2>
+    <ol class="etapes">
+      <li><h3>Audit</h3><p>Nous regardons comment vous travaillez : achats, dépôt, atelier, livraisons. Vous recevez un pack recommandé et un devis.</p></li>
+      <li><h3>Mise en service</h3><p>Nous installons le serveur et les postes chez vous, puis nous réglons vos dépôts, vos produits et vos droits d'accès.</p></li>
+      <li><h3>Reprise des données</h3><p>Vos produits, fournisseurs, clients et stocks sont repris depuis Excel ou votre ancien logiciel, puis vérifiés avec vous.</p></li>
+      <li><h3>Formation</h3><p>Une session pour les responsables, une pour les équipes, sur vos propres données.</p></li>
+      <li><h3>Suivi</h3><p>Une question, un nouveau besoin, un nouveau site : nous intervenons à la demande, sur devis.</p></li>
+    </ol>
+    <div class="android">
+      <div><h3>L'ERP dans la poche, avec Android</h3>
+      <p>Au dépôt ou à l'atelier, vos équipes scannent un lot, déclarent un mouvement et reçoivent les alertes sur leur téléphone. L'application se connecte à votre serveur, par votre réseau.</p></div>
+      <p class="android-prix">Comprise dans le pack Complet, en option dans les autres.</p>
+    </div>
+  </div>
+</section>
 
-                        <div class="preview-panels">
-                            <div class="fake-chart">
-                                <div class="panel-heading">Activité</div>
-                                <div class="bars">
-                                    <b style="height:42%"></b>
-                                    <b style="height:65%"></b>
-                                    <b style="height:52%"></b>
-                                    <b style="height:82%"></b>
-                                    <b style="height:70%"></b>
-                                    <b style="height:92%"></b>
-                                    <b style="height:76%"></b>
-                                </div>
-                            </div>
-                            <div class="fake-list">
-                                <div class="panel-heading">Alertes</div>
-                                <p><span class="alert orange"></span> Stock à surveiller</p>
-                                <p><span class="alert blue"></span> Commande en cours</p>
-                                <p><span class="alert green"></span> Production terminée</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="apropos" id="apropos">
+  <div class="cadre deux">
+    <div>
+      <h2>Qui sommes-nous</h2>
+      <p>DIGITOP est une société d'audit et de digitalisation. Nous partons du terrain : qui saisit quoi, où l'information se perd, ce qui manque au moment d'un audit.</p>
+      <p>Nous développons nous-mêmes notre ERP. La personne qui vous écoute parle directement à celle qui le construit.</p>
+    </div>
+    <div>
+      <h2>Pourquoi nous choisir</h2>
+      <ul class="raisons">
+        <li><b>Vos données restent chez vous.</b> Le serveur est dans vos locaux et l'ERP fonctionne sans Internet.</li>
+        <li><b>Pas d'abonnement.</b> La licence est à vie, vous ne payez que ce que vous ajoutez.</li>
+        <li><b>Des sauvegardes automatiques.</b> En cas de panne, vous repartez d'une copie récente.</li>
+        <li><b>Un seul interlocuteur,</b> de l'audit à la formation.</li>
+      </ul>
+    </div>
+  </div>
+  <!-- ILS NOUS FONT CONFIANCE : à activer avec de vrais clients, et leur accord.
+       Mettre les logos dans images/clients/ puis retirer ces marques de commentaire.
+  <div class="cadre clients">
+    <h2>Ils nous font confiance</h2>
+    <ul>
+      <li><img src="images/clients/nom.svg" alt="Nom du client" height="44"></li>
+    </ul>
+  </div>
+  -->
+</section>
 
-    <section id="solution" class="section">
-        <div class="container">
-            <div class="section-heading">
-                <div class="eyebrow">UNE VISION UNIQUE</div>
-                <h2>Une gestion plus simple, au même endroit.</h2>
-                <p>
-                    Une plateforme pensée pour connecter les différents processus
-                    de l'entreprise et donner une vision claire de l'activité.
-                </p>
-            </div>
+<section class="questions" id="questions">
+  <div class="cadre etroit">
+    <h2>Questions fréquentes</h2>
+    <details><summary>Faut-il une connexion Internet&nbsp;?</summary><p>Non. L'ERP fonctionne sur le réseau de votre entreprise, même si Internet est coupé.</p></details>
+    <details><summary>Que se passe-t-il si nous changeons de PC serveur&nbsp;?</summary><p>Prévenez-nous : nous transférons l'installation et la licence sur le nouveau serveur.</p></details>
+    <details><summary>Pouvons-nous commencer petit&nbsp;?</summary><p>Oui. Commencez par le pack Basic, puis ajoutez la production ou les ventes. Vos données restent en place.</p></details>
+    <details><summary>Les mises à jour sont-elles payantes&nbsp;?</summary><p>Les corrections sont comprises. Les nouvelles fonctions sont proposées sur devis, et vous choisissez.</p></details>
+  </div>
+</section>
 
-            <div class="process">
-                <div class="process-card"><span>01</span><strong>Achats</strong><small>Demandes, commandes et fournisseurs</small></div>
-                <div class="process-arrow">→</div>
-                <div class="process-card"><span>02</span><strong>Stocks</strong><small>Produits, lots, warehouses et mouvements</small></div>
-                <div class="process-arrow">→</div>
-                <div class="process-card"><span>03</span><strong>Production</strong><small>Ordres et suivi des opérations</small></div>
-                <div class="process-arrow">→</div>
-                <div class="process-card"><span>04</span><strong>Pilotage</strong><small>Indicateurs et visibilité globale</small></div>
-            </div>
-        </div>
-    </section>
-
-    <section id="modules" class="section section-soft">
-        <div class="container">
-            <div class="section-heading">
-                <div class="eyebrow">LA SOLUTION</div>
-                <h2>Les opérations essentielles réunies.</h2>
-            </div>
-
-            <div class="feature-grid">
-                <article class="feature-card large">
-                    <div class="feature-icon">▦</div>
-                    <h3>Gestion des stocks</h3>
-                    <p>Une vision claire des stocks, lots, emplacements et mouvements.</p>
-                    <div class="feature-tags"><span>Lots</span><span>Stock</span><span>Warehouses</span></div>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">↗</div>
-                    <h3>Achats</h3>
-                    <p>Centralisez les demandes, commandes et fournisseurs.</p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">⚙</div>
-                    <h3>Production</h3>
-                    <p>Suivez les ordres et les opérations de fabrication.</p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">⌁</div>
-                    <h3>Traçabilité</h3>
-                    <p>Suivez les flux et retrouvez rapidement l'origine des opérations.</p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">◫</div>
-                    <h3>Tableaux de bord</h3>
-                    <p>Transformez les données opérationnelles en indicateurs utiles.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section id="apropos" class="section">
-        <div class="container split">
-            <div>
-                <div class="eyebrow">DIGITOP</div>
-                <h2>La technologie au service des opérations.</h2>
-                <p>
-                    DIGITOP développe des solutions de gestion conçues autour des
-                    processus réels des entreprises. L'objectif : moins de dispersion,
-                    plus de visibilité et des décisions plus rapides.
-                </p>
-            </div>
-
-            <div class="principles">
-                <div><strong>Simple</strong><span>Une interface claire pour les équipes.</span></div>
-                <div><strong>Opérationnel</strong><span>Conçu autour du travail quotidien.</span></div>
-                <div><strong>Évolutif</strong><span>Une solution qui accompagne votre croissance.</span></div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="cta-section">
-        <div class="container cta">
-            <div>
-                <div class="eyebrow">PARLONS DE VOTRE ENTREPRISE</div>
-                <h2>Découvrez DIGITOP en démonstration.</h2>
-                <p>Présentez-nous votre organisation et découvrez comment digitaliser vos opérations.</p>
-            </div>
-            <a class="button white" href="mailto:contact@digitop.dz?subject=Demande%20de%20démonstration%20DIGITOP">
-                Demander une démonstration
-            </a>
-        </div>
-    </section>
+<section class="contact" id="contact">
+  <div class="cadre deux">
+    <div>
+      <h2>Voyons l'ERP ensemble</h2>
+      <p>Nous vous proposons une démonstration avec des exemples proches de votre métier.</p>
+      <ul class="coordonnees" id="coordonnees"></ul>
+      <p class="bientot" id="bientot" hidden>Contact bientôt disponible.</p>
+    </div>
+    <form class="formulaire" id="formulaire">
+      <label>Votre nom<input name="nom" required autocomplete="name"></label>
+      <label>Entreprise<input name="entreprise" required autocomplete="organization"></label>
+      <label>Téléphone<input name="telephone" type="tel" required autocomplete="tel"></label>
+      <label>Pack envisagé<select name="pack"><option>Je ne sais pas encore</option><option>Basic</option><option>Avancé</option><option>Complet</option></select></label>
+      <label class="large">Votre activité<textarea name="message" rows="4"></textarea></label>
+      <div class="large envoi"><button class="bouton" type="submit">Préparer l'e-mail</button>
+      <button class="bouton contour" type="button" id="whatsapp" hidden>Envoyer par WhatsApp</button></div>
+      <p class="large aide" id="etat" role="status">Votre messagerie s'ouvre avec la demande déjà rédigée.</p>
+    </form>
+  </div>
+</section>
 </main>
 
-<footer>
-    <div class="container footer">
-        <div class="brand footer-brand">
-            <span class="brand-mark">D</span>
-            <span><strong>DIGITOP</strong><small>Digital Operations</small></span>
-        </div>
-        <span>© 2026 DIGITOP. Tous droits réservés.</span>
-    </div>
-</footer>
-
+<footer class="bas"><div class="cadre bas-ligne">
+  <span>© 2026 DIGITOP, audit et digitalisation</span>
+  <nav aria-label="Pied de page"><a href="#packs">Packs et prix</a><a href="#questions">Questions fréquentes</a><a href="#contact">Contact</a></nav>
+</div></footer>
 <script src="script.js"></script>
 </body>
 </html>

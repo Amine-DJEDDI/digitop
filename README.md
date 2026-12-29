@@ -1,14 +1,12 @@
-# DIGITOP — Digital Operations
+# DIGITOP
 
-Site vitrine statique de présentation de DIGITOP.
+Site vitrine de l'ERP, publié avec GitHub Pages.
 
-## Fichiers
+- `index.html` : textes et prix affichés dans les packs
+- `script.js` : coordonnées (`CONTACT`) et prix du calculateur (`PRIX`), tout en haut du fichier
+- `style.css` : design
+- `images/` : captures de l'ERP (données d'exemple)
+- `fonts/` : polices Archivo et Public Sans (licence OFL)
 
-- `index.html` — structure du site
-- `style.css` — design et responsive
-- `script.js` — interactions JavaScript
-- `images/` — emplacement pour les captures de l'ERP
-
-## Publication
-
-Le site peut être publié directement avec GitHub Pages.
+Un prix se change à deux endroits : `index.html` et `script.js`.
+La section « Ils nous font confiance » est masquée dans `index.html`, à activer avec de vrais clients.
